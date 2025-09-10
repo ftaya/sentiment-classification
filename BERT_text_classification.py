@@ -6,7 +6,7 @@ checkpoint = "nlptown/bert-base-multilingual-uncased-sentiment"
 tokenizer = AutoTokenizer.from_pretrained(checkpoint)
 model = AutoModelForSequenceClassification.from_pretrained(checkpoint)
 
-print("🌍 Multilingual Sentiment Analyzer (type 'quit' to exit)\n")
+print(" Multilingual Sentiment Analyzer (type 'quit' to exit)\n")
 
 while True:
     text = input("Type a sentence to analyze: ")
